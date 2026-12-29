@@ -8,10 +8,13 @@
     <title>Tráfego pago para revenda de caminhões | Clickfy</title>
     <meta
       name="description"
-      content="Agência de marketing para revenda de caminhões em todo o Brasil. Anunciamos seu estoque no Google, Facebook e Instagram para gerar contatos no WhatsApp."
+      content="Agência de marketing para revenda de caminhões. Gestão de tráfego pago, produção de vídeos, sites com estoque e CRM com inteligência artificial para sua equipe."
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://www.clickfy.online/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://www.clickfy.online/" />
+    <link rel="alternate" hreflang="pt-PT" href="https://www.clickfy.online/pt/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.clickfy.online/" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Clickfy" />
@@ -19,7 +22,7 @@
     <meta property="og:title" content="Tráfego pago para revenda de caminhões | Clickfy" />
     <meta
       property="og:description"
-      content="Agência de marketing para revenda de caminhões em todo o Brasil. Anunciamos seu estoque no Google, Facebook e Instagram para gerar contatos no WhatsApp."
+      content="Agência de marketing para revenda de caminhões. Gestão de tráfego pago, produção de vídeos, sites com estoque e CRM com inteligência artificial para sua equipe."
     />
     <meta property="og:image" content="https://www.clickfy.online/assets/clickfy-caminhoes.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -29,11 +32,11 @@
     <meta name="twitter:title" content="Tráfego pago para revenda de caminhões | Clickfy" />
     <meta
       name="twitter:description"
-      content="Agência de marketing para revenda de caminhões em todo o Brasil. Anunciamos seu estoque no Google, Facebook e Instagram para gerar contatos no WhatsApp."
+      content="Agência de marketing para revenda de caminhões. Gestão de tráfego pago, produção de vídeos, sites com estoque e CRM com inteligência artificial para sua equipe."
     />
     <meta name="twitter:image" content="https://www.clickfy.online/assets/clickfy-caminhoes.jpg" />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="preload" href="assets/plus-jakarta-sans-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="preload" href="/assets/plus-jakarta-sans-700.woff2" as="font" type="font/woff2" crossorigin />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -48,12 +51,19 @@
             "sameAs": ["https://www.instagram.com/clickfy.caminhoes/"],
             "founder": {
               "@type": "Person",
-              "name": "Artur dos Santos",
+              "name": "Arthur dos Santos",
               "sameAs": "https://www.instagram.com/eusouarturr/"
             },
             "areaServed": {
               "@type": "Country",
               "name": "Brasil"
+            },
+            "email": "1clickfy@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Passo Fundo",
+              "addressRegion": "RS",
+              "addressCountry": "BR"
             }
           },
           {
@@ -65,14 +75,14 @@
             "publisher": {
               "@id": "https://www.clickfy.online/#clickfy"
             },
-            "inLanguage": "pt-BR"
+            "inLanguage": ["pt-BR", "pt-PT"]
           },
           {
             "@type": "WebPage",
             "@id": "https://www.clickfy.online/#pagina",
             "url": "https://www.clickfy.online/",
             "name": "Tráfego pago para revenda de caminhões | Clickfy",
-            "description": "Agência de marketing para revenda de caminhões em todo o Brasil. Anunciamos seu estoque no Google, Facebook e Instagram para gerar contatos no WhatsApp.",
+            "description": "Agência de marketing para revenda de caminhões. Gestão de tráfego pago, produção de vídeos, sites com estoque e CRM com inteligência artificial para sua equipe.",
             "inLanguage": "pt-BR",
             "isPartOf": {
               "@id": "https://www.clickfy.online/#website"
@@ -97,32 +107,54 @@
               "Gestão de tráfego pago para revenda de caminhões",
               "Produção de fotos e vídeos para anúncios de caminhões",
               "Gestão de redes sociais",
-              "Automação de atendimento no WhatsApp"
+              "Automação de atendimento no WhatsApp",
+              "Criação de sites para revendas de caminhões",
+              "CRM para gestão de vendas de caminhões"
             ]
           }
         ]
       }
     </script>
-    <link rel="icon" href="assets/clickfy-logo.jpg" />
+    <link rel="icon" href="/assets/clickfy-logo.jpg" />
     <script>
       try {
-        const t = localStorage.getItem('clickfy-theme');
+        const t = localStorage.getItem('clickfy-consent') === 'accepted' && localStorage.getItem('clickfy-theme');
         document.documentElement.dataset.theme = t === 'light' ? 'light' : 'dark';
       } catch {
         document.documentElement.dataset.theme = 'dark';
       }
     </script>
-    <script type="module" src="app.js"></script>
+    <script type="module" src="/app.js"></script>
     <noscript
       ><style>
         .theme-toggle,
         .menu-toggle,
-        .client-controls,
-        #privacy-open {
+        #privacy-open,
+        #cookie-settings {
           display: none !important;
         }
         #client-fallback[hidden] {
           display: block !important;
+        }
+        @media (max-width: 960px) {
+          nav#navigation {
+            display: flex;
+            justify-content: space-around;
+            gap: 8px;
+            padding: 8px;
+            flex-flow: row wrap;
+          }
+          nav#navigation a {
+            padding: 4px;
+            font-size: 12px;
+          }
+          nav#navigation .button {
+            display: none;
+          }
+          .hero-inner,
+          .about-intro {
+            padding-top: 170px;
+          }
         }
       </style></noscript
     >
@@ -131,9 +163,50 @@
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
     <header class="header">
       <div class="container nav-wrap">
-        <a href="#inicio" class="brand" aria-label="Clickfy, início"
-          ><img src="assets/clickfy-logo-oficial.png" width="1121" height="357" alt="Clickfy"
+        <a href="/#inicio" class="brand" aria-label="Clickfy, início"
+          ><img src="/assets/clickfy-logo-oficial.png" width="1121" height="357" alt="Clickfy"
         /></a>
+        <nav id="navigation" aria-label="Navegação principal">
+          <a href="/#assessoria">Serviços</a><a href="/#resultados">Resultados</a>
+          <a href="/sobre/">Sobre a Clickfy</a>
+          <a class="button button-small" href="/#conversa">Contato <span aria-hidden="true">↗</span></a>
+        </nav>
+        <details id="language-menu" class="language">
+          <summary aria-label="Selecionar idioma">
+            <svg
+              width="18"
+              height="18"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="9.5" />
+              <ellipse cx="12" cy="12" rx="4" ry="9.5" />
+              <path d="M2.5 12h19" /></svg
+            ><span>BR</span
+            ><svg
+              width="14"
+              height="14"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </summary>
+          <div class="language-options">
+            <a lang="pt-BR" aria-current="page" hreflang="pt-BR" href="/">Português do Brasil</a
+            ><a lang="pt-PT" hreflang="pt-PT" href="/pt/">Português de Portugal</a>
+          </div>
+        </details>
         <button
           class="theme-toggle"
           id="theme-toggle"
@@ -165,28 +238,36 @@
           </svg>
           <span class="theme-label">Tema claro</span>
         </button>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
-          Menu <span aria-hidden="true">☰</span>
-        </button>
 
-        <nav id="navigation" aria-label="Navegação principal">
-          <a href="#assessoria">Serviços</a>
-          <a href="#clientes">Clientes</a>
-          <a href="#resultados">Resultados</a>
-          <a href="#sobre">Sobre a Clickfy</a>
-          <a href="#duvidas">Dúvidas</a>
-          <a class="button button-small" href="#conversa"
-            >Falar com a Clickfy <span aria-hidden="true">↗</span></a
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Menu"
+          aria-expanded="false"
+          aria-controls="navigation"
+        >
+          <svg
+            width="22"
+            height="22"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
           >
-        </nav>
+            <path d="M3 7h18M3 17h18" />
+          </svg>
+        </button>
       </div>
     </header>
     <main id="conteudo">
       <section class="hero" id="inicio" aria-labelledby="hero-title">
         <picture class="hero-photo">
-          <source media="(max-width: 760px)" srcset="assets/revenda-de-caminhoes-1120.webp" />
+          <source media="(max-width: 760px)" srcset="/assets/revenda-de-caminhoes-1120.webp" />
           <img
-            src="assets/revenda-de-caminhoes.webp"
+            src="/assets/revenda-de-caminhoes.webp"
             width="1942"
             height="809"
             fetchpriority="high"
@@ -195,20 +276,20 @@
         </picture>
         <div class="container hero-inner">
           <div class="hero-copy">
-            <p class="eyebrow">Especialistas no setor de pesados</p>
+            <p class="eyebrow">Agência especializada em pesados</p>
             <h1 id="hero-title">Marketing para <br />revenda de <br /><span>caminhões.</span></h1>
             <p class="hero-description">
-              Anunciamos os caminhões do seu pátio no Google, no Instagram e no Facebook para levar compradores
-              direto ao WhatsApp dos seus vendedores.
+              A Clickfy é a agência de marketing da sua revenda. Nossa equipe cria seu site, produz fotos e vídeos
+              e gerencia os anúncios que levam compradores até seus vendedores.
             </p>
             <div class="hero-actions">
               <a
                 class="button"
                 data-direct-whatsapp
-                href="https://wa.me/5554981254077?text=Ol%C3%A1%2C%20Artur!%20Vim%20pelo%20site%20da%20Clickfy%20e%20quero%20saber%20mais%20sobre%20marketing%20para%20o%20setor%20de%20caminh%C3%B5es."
+                href="https://wa.me/5554981254077?text=Ol%C3%A1%2C%20equipe%20da%20Clickfy!%20Quero%20conhecer%20os%20servi%C3%A7os%20de%20marketing%20da%20ag%C3%AAncia."
                 target="_blank"
                 rel="noopener noreferrer"
-                >Quero vender mais caminhões <span aria-hidden="true">↗</span></a
+                >Falar com a agência <span aria-hidden="true">↗</span></a
               >
               <a href="#resultados" class="text-link">Ver resultados <span aria-hidden="true">↓</span></a>
             </div>
@@ -250,9 +331,8 @@
             <h2>Do anúncio do caminhão à <span>visita ao pátio.</span></h2>
           </div>
           <p>
-            A Clickfy é uma agência de marketing especializada em revendas de caminhões de todo o Brasil. Nossa
-            equipe cuida dos anúncios de cada veículo, da apresentação do estoque e do primeiro contato com o
-            comprador.
+            Da escolha dos caminhões que vão para a campanha ao acompanhamento das propostas, nossa equipe trabalha
+            junto com os vendedores da sua revenda.
           </p>
         </div>
         <div class="service-list">
@@ -293,8 +373,32 @@
             ></span>
             <h3>Fotos, vídeos e redes sociais</h3>
             <p>
-              Mostramos cabine, pneus, chassi e detalhes de conservação. Nas publicações do Instagram e do
-              Facebook, o comprador encontra ano, quilometragem e configuração antes de chamar seu vendedor.
+              Nossa equipe de audiovisual faz fotos e gravações profissionais da sua revenda e dos caminhões.
+              Também orientamos seu time sobre os melhores ângulos, como mostrar a quilometragem no painel e quais
+              detalhes da configuração destacar nas redes sociais.
+            </p>
+          </article>
+          <article class="service-item">
+            <span class="service-icon" aria-hidden="true"
+              ><svg
+                width="28"
+                height="28"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M2 9h20M6 6.5h.1m3 0h.1M6 13h4M6 16h7" /></svg
+            ></span>
+            <h3>Criação de sites para revendas</h3>
+            <p>
+              Criamos o site da sua loja com estoque atualizado, filtros por marca e modelo e uma página para cada
+              caminhão. Ao abrir o WhatsApp, o comprador já leva o veículo escolhido para a conversa com o
+              vendedor.
             </p>
           </article>
           <article class="service-item">
@@ -312,10 +416,11 @@
                 <path d="M21 11a9 9 0 0 1-13 8l-5 2 1.5-5A9 9 0 1 1 21 11Z" />
                 <path d="M8 10h8M8 14h5" /></svg
             ></span>
-            <h3>Atendimento no WhatsApp</h3>
+            <h3>CRM hiperpersonalizado com IA</h3>
             <p>
-              Configuramos automações com inteligência artificial para identificar o caminhão de interesse, a
-              cidade do comprador e se há veículo na troca. O vendedor recebe a conversa com essas informações.
+              Configuramos o CRM de acordo com o processo de vendas da sua loja. No WhatsApp, a inteligência
+              artificial identifica o caminhão de interesse, a cidade do comprador e se há veículo na troca. O
+              vendedor recebe essas informações e acompanha cada negociação até o fechamento.
             </p>
           </article>
           <article class="service-item">
@@ -340,22 +445,14 @@
             </p>
           </article>
         </div>
-        <a class="text-link" href="#conversa">Conversar sobre o meu estoque <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="#conversa"
+          >Quero uma proposta para minha revenda <span aria-hidden="true">↗</span></a
+        >
       </section>
       <section class="clients-section" id="clientes" aria-labelledby="clients-heading">
         <div class="container clients-top">
           <div>
-            <p class="eyebrow">Clientes</p>
-            <h2 id="clients-heading">Quem já trabalhou com a Clickfy</h2>
-          </div>
-          <div class="client-controls">
-            <button class="client-direction" id="client-previous" type="button" aria-label="Ver marcas anteriores">
-              ←</button
-            ><button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">
-              Pausar carrossel <span aria-hidden="true">Ⅱ</span></button
-            ><button class="client-direction" id="client-next" type="button" aria-label="Ver próximas marcas">
-              →
-            </button>
+            <h2 id="clients-heading">Quem confia na Clickfy</h2>
           </div>
         </div>
         <div class="client-marquee" role="group" aria-label="Marcas atendidas pela Clickfy">
@@ -385,7 +482,7 @@
               aria-label="Ver publicação sobre dois caminhões vendidos nos primeiros 30 dias"
             >
               <img
-                src="assets/case-revenda.jpg"
+                src="/assets/case-revenda.jpg"
                 width="512"
                 height="640"
                 loading="lazy"
@@ -416,7 +513,7 @@
               aria-label="Ver publicação sobre r$ 480 em anúncios no instagram"
             >
               <img
-                src="assets/case-anuncio.jpg"
+                src="/assets/case-anuncio.jpg"
                 width="512"
                 height="640"
                 loading="lazy"
@@ -455,31 +552,41 @@
       <section class="specialty-section" id="segmentos" aria-labelledby="specialty-heading">
         <div class="container specialty-layout">
           <div>
-            <p class="eyebrow">Outros segmentos</p>
-            <h2 id="specialty-heading">Quem mais atendemos no <span>setor de caminhões?</span></h2>
+            <h2 id="specialty-heading">O caminhão sai da loja. <span>O nosso trabalho continua.</span></h2>
+            <p class="sector-intro">
+              Também cuidamos do marketing de quem fornece as peças, transporta a carga, financia a compra e
+              protege o caminhão.
+            </p>
             <a class="light-link" href="#conversa">Falar sobre minha empresa <span aria-hidden="true">↗</span></a>
           </div>
           <dl class="segments">
             <div>
-              <dt>Autopeças para caminhões</dt>
+              <dt>Peças para caminhões</dt>
               <dd>
-                Anúncios por peça, código e modelo de caminhão para gerar pedidos de orçamento no balcão e no
-                WhatsApp.
+                Para lojas de autopeças, criamos anúncios pelo código da peça e pelo modelo do caminhão. Assim o
+                cliente já chega ao balcão com um pedido de orçamento específico.
               </dd>
             </div>
             <div>
               <dt>Transportadoras</dt>
               <dd>
-                Campanhas por tipo de carga e rota atendida para chegar a empresas que precisam contratar frete.
+                Divulgamos as rotas e os tipos de carga que a sua frota atende para atrair empresas que precisam
+                contratar frete.
               </dd>
             </div>
             <div>
-              <dt>Financeiras de caminhões</dt>
-              <dd>Captação de compradores que querem simular o financiamento de um caminhão novo ou usado.</dd>
+              <dt>Financiamento de caminhões</dt>
+              <dd>
+                Conectamos financeiras a compradores que querem simular a entrada e as parcelas de um caminhão novo
+                ou usado.
+              </dd>
             </div>
             <div>
-              <dt>Corretoras de seguros para caminhões</dt>
-              <dd>Campanhas para motoristas e frotistas que buscam cotação ou renovação do seguro.</dd>
+              <dt>Corretoras de seguros</dt>
+              <dd>
+                Criamos campanhas para caminhoneiros e frotistas que precisam de uma cotação ou querem renovar o
+                seguro do caminhão.
+              </dd>
             </div>
           </dl>
         </div>
@@ -490,48 +597,6 @@
           <h2>Campanhas e bastidores das revendas.</h2>
         </div>
         <div class="video-grid" id="video-grid"></div>
-      </section>
-      <section class="about-section" id="sobre">
-        <div class="container about-layout">
-          <figure class="founder-portrait">
-            <img
-              src="assets/artur-ceo.webp"
-              width="1200"
-              height="1200"
-              loading="lazy"
-              alt="Artur dos Santos, CEO da Clickfy, de braços cruzados em um ambiente industrial"
-            />
-            <figcaption>
-              <span>Artur dos Santos · Fundador da Clickfy</span><span aria-hidden="true">↗</span>
-            </figcaption>
-          </figure>
-          <div class="about-copy about-heading">
-            <p class="eyebrow">Sobre a Clickfy</p>
-            <h2>Prazer, eu sou o Artur.</h2>
-            <p class="large-copy">
-              Quando uma revenda me diz que recebeu cem mensagens, minha primeira pergunta é quantas viraram
-              proposta.
-            </p>
-            <p>
-              Trabalho com internet desde os 15 anos. Hoje, à frente da Clickfy, converso com donos de revendas e
-              vendedores para entender quais caminhões estão parados no pátio e o que os compradores perguntam no
-              WhatsApp.
-            </p>
-            <p>É daí que vêm as ideias para os vídeos, os anúncios e a estratégia de cada loja.</p>
-            <div class="founder-links">
-              <a class="text-link" href="#conversa"
-                >Vamos falar da sua revenda? <span aria-hidden="true">↗</span></a
-              ><a
-                class="founder-instagram"
-                data-founder-instagram
-                href="https://www.instagram.com/eusouarturr/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >@eusouarturr ↗</a
-              >
-            </div>
-          </div>
-        </div>
       </section>
       <section class="section container questions" id="duvidas" aria-labelledby="questions-heading">
         <div>
@@ -596,22 +661,20 @@
         <div class="container contact-layout">
           <div class="contact-copy">
             <p class="eyebrow">Fale com a Clickfy</p>
-            <h2>Qual caminhão você quer <span>vender primeiro?</span></h2>
+            <h2>Vamos falar da <span>sua empresa?</span></h2>
             <p>
-              Conte o que tem no pátio e em qual região sua equipe vende. Vamos conversar pelo WhatsApp sobre como
-              anunciar seu estoque.
+              Preencha os três campos e confira a mensagem antes de abrir a conversa com a Clickfy no WhatsApp.
             </p>
             <a
               class="light-link"
               data-direct-whatsapp
-              href="https://wa.me/5554981254077?text=Ol%C3%A1%2C%20Artur!%20Vim%20pelo%20site%20da%20Clickfy%20e%20quero%20saber%20mais%20sobre%20marketing%20para%20o%20setor%20de%20caminh%C3%B5es."
+              href="https://wa.me/5554981254077?text=Ol%C3%A1%2C%20equipe%20da%20Clickfy!%20Quero%20conhecer%20os%20servi%C3%A7os%20de%20marketing%20da%20ag%C3%AAncia."
               target="_blank"
               rel="noopener noreferrer"
               >Prefiro falar direto no WhatsApp <span aria-hidden="true">↗</span></a
             >
           </div>
           <form id="contact-form" class="contact-form" hidden>
-            <div class="form-intro"><p>Sobre a sua empresa</p></div>
             <div class="form-row">
               <label for="name"
                 >Seu nome<input
@@ -645,19 +708,8 @@
                 <option>Corretora de seguros para caminhões</option>
               </select>
             </label>
-            <label for="goal"
-              >O que você quer anunciar?<textarea
-                id="goal"
-                name="goal"
-                rows="3"
-                placeholder="Ex. Tenho dois FH 540 para vender no Sul."
-                required
-                minlength="10"
-                maxlength="1500"
-              ></textarea>
-            </label>
             <button class="button" type="submit">Preparar mensagem <span aria-hidden="true">↗</span></button>
-            <p class="form-note">Você poderá revisar a mensagem antes de abrir o WhatsApp.</p>
+
             <p class="form-error" id="form-error" role="alert" hidden></p>
           </form>
         </div>
@@ -665,21 +717,98 @@
     </main>
     <footer>
       <div class="container footer-main">
-        <a href="#inicio" class="brand" aria-label="Voltar ao início"
-          ><img src="assets/clickfy-logo-oficial.png" width="140" height="45" alt="Clickfy"
-        /></a>
-        <p>Marketing para revenda de caminhões.<br />De Passo Fundo, RS, para todo o Brasil.</p>
-        <a
-          data-instagram
-          href="https://www.instagram.com/clickfy.caminhoes/"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Instagram da Clickfy <span aria-hidden="true">↗</span></a
-        >
+        <div class="footer-brand">
+          <a href="/#inicio" class="brand" aria-label="Clickfy, início"
+            ><img src="/assets/clickfy-logo-oficial.png" width="1121" height="357" alt="Clickfy" /></a
+          ><span
+            ><svg
+              width="22"
+              height="22"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.75" /></svg
+            >Passo Fundo, RS</span
+          >
+        </div>
+        <div class="footer-links">
+          <a
+            href="https://www.instagram.com/clickfy.caminhoes/"
+            data-instagram
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg
+              width="22"
+              height="22"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4.2" />
+              <circle cx="17.4" cy="6.8" r=".6" fill="currentColor" />
+            </svg>
+            Instagram da Clickfy</a
+          ><a href="mailto:1clickfy@gmail.com"
+            ><svg
+              width="22"
+              height="22"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="4.5" width="20" height="15" rx="2.5" />
+              <path d="m3 6 9 7 9-7" />
+            </svg>
+            1clickfy@gmail.com</a
+          >
+        </div>
+        <div class="footer-links">
+          <a
+            href="https://wa.me/5554981254077?text=Ol%C3%A1%2C%20equipe%20da%20Clickfy!%20Quero%20me%20candidatar%20a%20uma%20vaga.%20Como%20posso%20enviar%20meu%20curr%C3%ADculo%3F"
+            data-careers-whatsapp
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg
+              width="22"
+              height="22"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="7" width="20" height="14" rx="2.5" />
+              <path d="M8 7V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3M2 12a20 20 0 0 0 20 0M12 12v3" />
+            </svg>
+            Trabalhe conosco <span aria-hidden="true">↗</span></a
+          >
+          <a href="/#duvidas">Dúvidas frequentes</a>
+        </div>
       </div>
       <div class="container footer-bottom">
-        <span>© <span id="year">2026</span> Clickfy · Marketing para o setor de caminhões</span
-        ><button type="button" id="privacy-open">Sobre seus dados</button>
+        <span>© <span id="year">2026</span> Clickfy</span>
+        <div class="policies">
+          <button type="button" id="privacy-open">Privacidade</button
+          ><button type="button" id="cookie-settings">Preferências de cookies</button>
+        </div>
+        <span>Site desenvolvido pela <strong>Clickfy Tech</strong></span>
       </div>
     </footer>
     <dialog id="message-dialog" aria-labelledby="message-title">
@@ -694,23 +823,35 @@
         <p class="form-note">A mensagem só será enviada quando você confirmar no WhatsApp.</p>
       </div>
     </dialog>
+
     <dialog id="privacy-dialog" aria-labelledby="privacy-title">
       <div class="dialog-content">
-        <button class="dialog-close" type="button" data-close-dialog aria-label="Fechar informações sobre dados">
-          ×
-        </button>
-        <p class="eyebrow">SOBRE SEUS DADOS</p>
-        <h2 id="privacy-title">Como usamos seus dados</h2>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Fechar">×</button>
+        <h2 id="privacy-title">Privacidade e cookies</h2>
         <p>
-          Este formulário prepara uma mensagem no seu navegador. O site não salva suas respostas em um banco de
-          dados.
+          O formulário prepara uma mensagem no seu navegador. A Clickfy só recebe os dados que você enviar pelo
+          WhatsApp. Quando você abre o aplicativo, a mensagem é compartilhada com o WhatsApp.
         </p>
         <p>
-          Ao abrir a conversa, você compartilha as informações com o WhatsApp. O envio da mensagem é confirmado por
-          você nesse aplicativo. A Clickfy utiliza o que você enviar para conversar sobre o seu projeto.
+          Guardamos sua escolha de cookies neste navegador. Se você aceitar, também salvamos suas preferências de
+          tema e idioma no armazenamento local. Não usamos cookies de publicidade ou de análise.
+        </p>
+        <p>
+          Você pode mudar sua escolha em “Preferências de cookies”, no rodapé. Para falar sobre seus dados, escreva
+          para <a href="mailto:1clickfy@gmail.com">1clickfy@gmail.com</a>.
         </p>
       </div>
     </dialog>
+    <aside id="cookie-banner" hidden aria-labelledby="cookie-title">
+      <div class="cookie-text">
+        <strong id="cookie-title">Cookies e preferências</strong>
+        <p>Podemos lembrar seu idioma e tema neste navegador?</p>
+      </div>
+      <div class="cookie-actions">
+        <button type="button" id="cookie-reject">Só essenciais</button
+        ><button type="button" id="cookie-accept">Aceitar</button>
+      </div>
+    </aside>
     <dialog id="video-dialog" aria-label="Reprodutor de vídeo">
       <div class="dialog-content">
         <button class="dialog-close" type="button" data-close-dialog aria-label="Fechar vídeo">×</button>
@@ -720,13 +861,13 @@
     <a
       class="whatsapp-float"
       data-direct-whatsapp
-      href="https://wa.me/5554981254077?text=Ol%C3%A1%2C%20Artur!%20Vim%20pelo%20site%20da%20Clickfy%20e%20quero%20saber%20mais%20sobre%20marketing%20para%20o%20setor%20de%20caminh%C3%B5es."
+      href="https://wa.me/5554981254077?text=Ol%C3%A1%2C%20equipe%20da%20Clickfy!%20Quero%20conhecer%20os%20servi%C3%A7os%20de%20marketing%20da%20ag%C3%AAncia."
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Falar com a Clickfy pelo WhatsApp"
     >
       <span class="whatsapp-caption" aria-hidden="true">Fale com a Clickfy</span>
-      <img src="assets/whatsapp.png" width="64" height="64" alt="" decoding="async" />
+      <img src="/assets/whatsapp.png" width="64" height="64" alt="" decoding="async" />
     </a>
   </body>
 </html>
