@@ -1,0 +1,136 @@
+.magazine {
+  max-width: 850px;
+  padding-block: 155px 92px;
+  overflow-wrap: anywhere;
+}
+.magazine article {
+  max-width: 710px;
+  margin: auto;
+}
+.magazine h1 {
+  font: bold clamp(2.15rem, 5vw, 4rem) / 1.1 var(--font-display);
+  letter-spacing: -0.048em;
+  margin: 26px 0;
+  text-wrap: balance;
+}
+.deck {
+  font-size: clamp(1.18rem, 2vw, 1.42rem);
+  line-height: 1.55;
+  color: var(--muted);
+}
+.by {
+  border-block: 1px solid var(--line);
+  padding: 18px 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.magazine h2 {
+  font-size: clamp(1.6rem, 3vw, 2.12rem);
+  margin: 2em 0 0.7em;
+}
+.reading,
+.talk {
+  font-size: 1.15rem;
+  line-height: 1.72;
+}
+.reading ul,
+.reading ol {
+  padding-left: 1.3em;
+}
+.reading li {
+  margin: 0.65em 0;
+}
+.reading li::marker,
+.reading a,
+.return,
+.journal span {
+  color: var(--accent-text);
+}
+.reading a,
+.return:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.talk,
+.budget {
+  margin: 46px auto;
+  padding: clamp(20px, 4vw, 40px);
+  background: var(--surface);
+  border-radius: 24px;
+}
+.talk h2,
+.budget h2 {
+  margin-top: 0;
+}
+.budget > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 14px;
+}
+.budget label,
+.return {
+  font-weight: 600;
+  font-size: 1rem;
+}
+.budget input {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--muted);
+  padding: 12px;
+  background: var(--bg);
+  font: inherit;
+  color: inherit;
+  border-radius: 10px;
+}
+.budget output {
+  display: block;
+  color: var(--accent-text);
+  margin-top: 24px;
+  font-weight: 600;
+}
+.editor {
+  border-top: 1px solid var(--line);
+}
+.journal {
+  margin: 34px 0;
+  border-top: 1px solid var(--line);
+}
+.journal a {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 23% 1fr auto;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0;
+}
+.journal strong {
+  font: 600 clamp(1.22rem, 2.2vw, 1.65rem) / 1.34 var(--font-display);
+  letter-spacing: -0.035em;
+}
+.journal small {
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 1rem;
+}
+.journal span {
+  font-size: 1.7rem;
+}
+.journal a:hover strong {
+  color: var(--accent-text);
+}
+@media (max-width: 680px) {
+  .magazine {
+    padding-block: 116px 55px;
+  }
+  .journal a {
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+  }
+  .journal small {
+    grid-column: 1/-1;
+  }
+  .reading,
+  .talk {
+    font-size: 1.09rem;
+  }
+}
