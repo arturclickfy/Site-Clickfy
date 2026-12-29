@@ -299,6 +299,12 @@ function renderClients(clients) {
     img.alt = '';
   });
   track.replaceChildren(group, clone);
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      track.style.animationPlayState = entry.isIntersecting ? '' : 'paused';
+    });
+    observer.observe(marquee);
+  }
   track.style.animationDuration = Math.max(38, clients.length * 4.5) + 's';
 
   // O teclado percorre a faixa sem controles visíveis. Com menos movimento, a rolagem é nativa.
@@ -417,7 +423,7 @@ function updateContactLinks() {
   const founder = safeUrl(config.founderInstagram);
   if (founder) document.querySelectorAll('[data-founder-instagram]').forEach((a) => (a.href = founder));
   document.querySelectorAll('[data-direct-whatsapp], [data-careers-whatsapp]').forEach((link) => {
-    const message = link.hasAttribute('data-careers-whatsapp') ? copy.careers : copy.direct;
+    const message = link.hasAttribute('data-careers-whatsapp') ? copy.careers : link.dataset.message || copy.direct;
     link.href = whatsappUrl(config.whatsapp, message);
   });
 }
